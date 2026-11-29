@@ -34,8 +34,7 @@ from sklearn.neighbors import NearestNeighbors
 from preprocess import PROCESSED_PATH, run_preprocessing
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODELS_DIR = os.path.join(BASE_DIR, "models")
-
+MODELS_DIR = BASE_DIR
 VECTORIZER_PATH = os.path.join(MODELS_DIR, "vectorizer.pkl")
 FEATURE_MATRIX_PATH = os.path.join(MODELS_DIR, "feature_matrix.pkl")
 NN_MODEL_PATH = os.path.join(MODELS_DIR, "nn_model.pkl")
